@@ -513,7 +513,23 @@ function parseMidi(buffer){
 
 // Built-in songs are embedded here so the page has no file dependencies.
 library = [
-  { "id": "bluey", "title": "Bluey Theme", "subtitle": "Wackadoo!", "emoji": "🐾", "color": "blue", "notes": ["E4", "D4", "C4", "B3", "G3", "A3", "C4", "A3", "G3", "E4", "D4", "C4", "B3", "G3", "A3", "C4"] },
+  { "id": "bluey", "title": "Bluey Theme", "subtitle": "Wackadoo!", "emoji": "🐾", "color": "blue", "notes": ["E4", "D4", "C4", "B3", "G3", "A3", "C4", "A3", "G3", "E4", "D4", "C4", "B3", "G3", "A3", "C4"] },{
+  id: "bluey-full",
+  title: "Bluey Theme (Full)",
+  subtitle: "Extended Theme Song",
+  emoji: "🐾",
+  color: "blue",
+  notes: [
+    "E4", "D4", "C4", "B3", "G3", "A3", "C4", "A3",
+    "G3", "E4", "D4", "C4", "B3", "G3", "A3", "C4",
+    "C4", "E4", "G4", "E4", "C4", "D4", "E4", "D4",
+    "C4", "B3", "G3", "A3", "B3", "C4", "C4", "E4",
+    "G4", "A4", "G4", "E4", "D4", "C4", "D4", "E4",
+    "C4", "E4", "D4", "C4", "B3", "G3", "A3", "C4",
+    "E5"
+  ]
+},
+
   { "id": "let-it-go", "title": "Let It Go", "subtitle": "Frozen chorus", "emoji": "❄️", "color": "lavender", "notes": ["A4", "B4", "C5", "G4", "G4", "D5", "C5", "A4", "A4", "A4", "A4", "B4", "C5", "A4", "B4", "C5", "G4", "E5", "E5", "D5"] },
   { "id": "golden", "title": "Golden", "subtitle": "HUNTR/X chorus", "emoji": "✨", "color": "peach", "notes": ["B4", "B4", "E5", "E5", "E5", "E5", "B4", "B4", "D5", "D5", "A4", "D5", "D5", "D5", "D5", "C5", "C5", "C5", "B4"] },
   { "id": "touch", "title": "Touch", "subtitle": "KATSEYE hook", "emoji": "💖", "color": "pink", "notes": ["F#4", "E4", "D4", "B3", "D4", "E4", "F#4", "A4", "F#4", "E4", "D4", "B3", "D4", "E4", "D4"] },
